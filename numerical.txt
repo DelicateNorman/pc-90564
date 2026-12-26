@@ -1,0 +1,6 @@
+pair tests (1, 4) (2, 3) 175
+pair tests (1, 2) (3, 4) 175
+three plus one 60
+odd tests at 0.19 40
+odd tests at 0.14 40
+trace cubic attained 49

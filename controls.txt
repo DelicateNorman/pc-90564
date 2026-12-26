@@ -1,0 +1,7 @@
+support 69/20 113/2560 0 4103/2048
+support 10/3 35/2112 2/11 185875/92928
+tangents 10184599127/5171400000 4833485081/2414700000
+radii passed
+raised target rejected opposite 4/5
+raised target rejected adjacent 4/5
+raised target rejected adjacent 9/10
